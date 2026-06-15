@@ -1,0 +1,146 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &499208712531792366
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2398713216611886329}
+  - component: {fileID: 4644885716159690931}
+  - component: {fileID: 1394824760474738500}
+  - component: {fileID: 3137187412595559670}
+  - component: {fileID: 4741009232396135301}
+  m_Layer: 0
+  m_Name: PlayerManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2398713216611886329
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 499208712531792366}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 19.948378, y: 2.315656, z: -9.2877}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4644885716159690931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 499208712531792366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af09ae56754985c4e944b9ae98f0ff15, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1394824760474738500
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 499208712531792366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d08e230c227075a4b8eb4a560767e2d6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  welcomePanel: {fileID: 0}
+  welcomeTitleText: {fileID: 0}
+  welcomeInfoText: {fileID: 0}
+  nameInputField: {fileID: 0}
+  sceneTitle: "MOD\xDCL 1: KORUYUCU EK\u0130PMAN (PPE)"
+  sceneInfo: "Olay yerine giri\u015F yapmak \xFCzeresiniz. Olay yeri kontaminasyonunu
+    \xF6nlemek ad\u0131na prosed\xFCre uygun olarak Galo\u015F, Maske ve Eldiveninizi
+    ku\u015Fan\u0131p g\xFCvenlik \u015Feridini \xE7ekiniz.\n\nEksik veya yanl\u0131\u015F
+    s\u0131rayla ekipman giymek ceza puan\u0131 alman\u0131za sebep olacakt\u0131r.\n\nBa\u015Far\u0131lar
+    Memur!"
+  notificationCanvas: {fileID: 0}
+  mesajYazisi: {fileID: 0}
+  oyuncuKamerasi: {fileID: 0}
+  gorevListesiPaneli: {fileID: 0}
+  gorevMaddeleri:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+--- !u!114 &3137187412595559670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 499208712531792366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18523795cfd2fba4aacab0dedf9f0a21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ModulAdi: "Mod\xFCl 2"
+  Gorevler:
+  - GorevAdi: "Galo\u015F Giyme"
+    BasariMesaji: "Galo\u015F giyildi."
+    GerekenSartlar: []
+    HataMesaji: 
+    HataCezasi: -10
+    TamamlanmaSesi: {fileID: 8300000, guid: 9d3ac13da27b4ae4ab4e6dffd197ada3, type: 3}
+    Tamamlandi: 0
+  - GorevAdi: Maske Takma
+    BasariMesaji: "Maske tak\u0131ld\u0131."
+    GerekenSartlar: []
+    HataMesaji: 
+    HataCezasi: -10
+    TamamlanmaSesi: {fileID: 8300000, guid: 3300dbb886e4344419b476f35a91cd99, type: 3}
+    Tamamlandi: 0
+  - GorevAdi: Eldiven Giyme
+    BasariMesaji: Eldiven giyildi.
+    GerekenSartlar: []
+    HataMesaji: 
+    HataCezasi: -10
+    TamamlanmaSesi: {fileID: 8300000, guid: 3300dbb886e4344419b476f35a91cd99, type: 3}
+    Tamamlandi: 0
+  - GorevAdi: "Olay Yeri G\xFCvenli\u011Fi"
+    BasariMesaji: "\u015Eerit \xC7ekildi."
+    GerekenSartlar: []
+    HataMesaji: 
+    HataCezasi: -20
+    TamamlanmaSesi: {fileID: 8300000, guid: c669c5e7709ce654b89674952379b74c, type: 3}
+    Tamamlandi: 0
+  uiManager: {fileID: 1394824760474738500}
+  varsayilanTamamlanmaSesi: {fileID: 8300000, guid: 9d3ac13da27b4ae4ab4e6dffd197ada3,
+    type: 3}
+  hataSesi: {fileID: 8300000, guid: f3bce11556b591f49905bd87df1e4576, type: 3}
+  audioSource: {fileID: 0}
+  cikisKapisi: {fileID: 0}
+--- !u!114 &4741009232396135301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 499208712531792366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1efb2a595b509fa4db81432725651f4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  arrowObject: {fileID: 0}
+  bobSpeed: 3
+  bobHeight: 0.15
+  targetAreaMesh: {fileID: 0}
+  tapeGrab: {fileID: 0}
+  pulseSpeed: 2

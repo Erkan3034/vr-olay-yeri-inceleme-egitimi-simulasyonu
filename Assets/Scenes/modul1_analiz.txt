@@ -1,0 +1,70 @@
+﻿## EĞİTİM MODÜL 1 - SAHNE İNCELEMESİ ##
+
+📌 Önemli Sistem Objesi: PlayerManager
+
+📌 Önemli Sistem Objesi: NotificationCanvas
+  └─ Image
+  └─ MesajYazisi
+  └─ KapatButonu
+
+📌 Önemli Sistem Objesi: XR Interaction Setup Variant
+  └─ Input Action Manager
+  └─ XR Interaction Manager
+  └─ EventSystem
+  └─ XR Origin (XR Rig)
+  └─ XR Device Simulator
+
+📌 Önemli Sistem Objesi: UIManager_Objesi
+
+📌 Önemli Sistem Objesi: GorevCanvas
+  └─ GörevListesiPaneli
+
+📌 Diğer Kök Objeler (Özet):
+  - Directional Light (0 çocuk)
+  - Plane (1 çocuk)
+  - Interactable Kinematic Torus (2 çocuk)
+  - kandaiComplete (12 çocuk)
+  - Cilindro low-bajo (3 çocuk)
+  - buyukSeritler (2 çocuk)
+  - table3 (3) (0 çocuk)
+  - a laptop (12) (0 çocuk)
+  - board1 (1) (0 çocuk)
+  - board1 (2) (0 çocuk)
+  - Romote Controller (1 çocuk)
+  - kanli_Sopa (1 çocuk)
+  - kan (0 çocuk)
+  - Cimbiz (2 çocuk)
+  - Buyutec (1 çocuk)
+  - evidence_marker_number_card (1 çocuk)
+  - evidence_markers__crime_scene (1 çocuk)
+  - Delil_Poseti (1 çocuk)
+  - eldivenler (2 çocuk)
+  - MasaSeridi (0 çocuk)
+  - HedefAlani (0 çocuk)
+  - sinifa_donus_kapisi (3 çocuk)
+  - eldiven_giyilebilir (2 çocuk)
+  - parmak_izi_olan_mermi (1 çocuk)
+  - masalar (83 çocuk)
+  - parmak_izi_olan_mermi (1) (1 çocuk)
+  - character (7 çocuk)
+  - character (1) (7 çocuk)
+  - character (2) (7 çocuk)
+  - character (3) (7 çocuk)
+  - character (4) (7 çocuk)
+  - character (8) (7 çocuk)
+  - character (6) (7 çocuk)
+  - character (7) (7 çocuk)
+  - character (5) (7 çocuk)
+  - character_erkek (10 çocuk)
+  - character_erkek (1) (10 çocuk)
+  - character_erkek (2) (10 çocuk)
+  - character_erkek (3) (10 çocuk)
+  - character_erkek (4) (10 çocuk)
+  - character_erkek (6) (10 çocuk)
+  - character_erkek (5) (10 çocuk)
+  - character_erkek (7) (10 çocuk)
+  - character_erkek (8) (10 çocuk)
+  - Sistem_Yoneticisi (0 çocuk)
+  - Cube (0 çocuk)
+  - Geri_Itme_Noktasi (0 çocuk)
+  - nesneler (59 çocuk)

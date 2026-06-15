@@ -1,0 +1,83 @@
+# ====================================================================
+#  Unity'nin urettigi / makineye ozel dosyalar
+# ====================================================================
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/.vs/
+/.vsconfig
+/.plastic/
+/.idea/
+/.gradle/
+
+# Visual Studio / Rider proje dosyalari (Unity bunlari yeniden uretir)
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Build ciktilari
+*.apk
+*.aab
+*.app
+*.unitypackage
+ExportedObj/
+crashlytics-build.properties
+sysinfo.txt
+
+# Plastic SCM / build anahtarlari
+/BuildKeys/
+~UnityDirMonSyncFile~*
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ====================================================================
+#  HAFIF REPO: sadece kendi kaynak kodumuz + sahneler.
+#  Ucuncu parti Asset Store paketleri ve buyuk binary asset'ler
+#  (3D modeller, ses, animasyon, Firebase native eklentileri vb.)
+#  repoya dahil EDILMEZ. Asagidaki whitelist ile sadece kendi
+#  klasorlerimiz takip edilir.
+# ====================================================================
+/Assets/*
+
+# Tutulacak klasorler (icerik + .meta)
+!/Assets/Scripts/
+!/Assets/Scripts.meta
+!/Assets/Scriptler/
+!/Assets/Scriptler.meta
+!/Assets/AI_Scripts/
+!/Assets/AI_Scripts.meta
+!/Assets/Scenes/
+!/Assets/Scenes.meta
+!/Assets/prefablar/
+!/Assets/prefablar.meta
+!/Assets/Prefabs/
+!/Assets/Prefabs.meta
+!/Assets/Settings/
+!/Assets/Settings.meta
+
+# Firebase istemci config'i (gizli degil ama yine de haric)
+/Assets/google-services.json
+/Assets/StreamingAssets/google-services-desktop.json
+
+# Otomatik uretilen / ekstrakt media klasorleri
+/doc_media_extract/
+/_2209a_figures/
